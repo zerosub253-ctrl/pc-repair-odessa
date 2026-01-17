@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC Master Odesa | Скорая Компьютерная Помощь</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'tech': ['Orbitron', 'sans-serif'],
+                        'body': ['Roboto', 'sans-serif'],
+                    },
+                    colors: {
+                        'neon-green': '#00ff41',
+                        'dark-bg': '#0a0a0a',
+                        'card-bg': '#111111',
+                    },
+                    boxShadow: {
+                        'neon': '0 0 10px rgba(0, 255, 65, 0.5), 0 0 20px rgba(0, 255, 65, 0.3)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #050505; color: #e0e0e0; font-family: 'Roboto', sans-serif; }
+        .matrix-text { text-shadow: 0 0 5px #00ff41; }
+        
+        /* Фон в клеточку */
+        .grid-bg {
+            background-image: linear-gradient(rgba(0, 255, 65, 0.03) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(0, 255, 65, 0.03) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden selection:bg-neon-green selection:text-black">
+
+    <nav class="fixed w-full z-50 bg-black/90 border-b border-green-900/30 backdrop-blur-md">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <span class="text-neon-green text-2xl">⚡</span>
+                <span class="font-tech text-2xl font-bold text-white tracking-widest">PC<span class="text-neon-green">FIX</span></span>
+            </div>
+            <div class="hidden md:flex gap-8 text-sm font-bold uppercase tracking-wider text-gray-400">
+                <a href="#services" class="hover:text-neon-green transition hover:shadow-neon">Услуги</a>
+                <a href="#prices" class="hover:text-neon-green transition hover:shadow-neon">Цены</a>
+                <a href="#contact" class="text-neon-green border border-neon-green px-4 py-1 rounded hover:bg-neon-green hover:text-black transition">Вызвать мастера</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative pt-32 pb-20 px-6 min-h-screen flex items-center grid-bg">
+        <div class="absolute top-20 right-0 w-96 h-96 bg-neon-green rounded-full mix-blend-color-dodge filter blur-[120px] opacity-10 animate-pulse"></div>
+
+        <div class="container mx-auto flex flex-col md:flex-row items-center gap-12 relative z-10">
+            <div class="md:w-1/2" data-aos="fade-right">
+                <div class="inline-flex items-center gap-2 border border-green-900 bg-green-900/20 px-3 py-1 rounded mb-6">
+                    <span class="w-2 h-2 bg-neon-green rounded-full animate-ping"></span>
+                    <span class="text-neon-green text-xs font-bold tracking-widest uppercase">Мастер свободен</span>
+                </div>
+                
+                <h1 class="text-5xl md:text-7xl font-tech font-black leading-tight mb-6 text-white uppercase">
+                    Компьютер <br>
+                    <span class="text-neon-green matrix-text">Тормозит?</span>
+                </h1>
+                
+                <p class="text-xl text-gray-400 mb-8 max-w-lg border-l-2 border-neon-green pl-4">
+                    Ремонт ПК и ноутбуков любой сложности в Одессе. 
+                    <br>Выезд мастера на дом за <span class="text-white font-bold">30 минут</span>.
+                    <br>Честная диагностика — <span class="text-neon-green">0 грн</span> при ремонте.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#contact" class="bg-neon-green text-black font-tech font-bold text-lg py-4 px-10 clip-path-polygon hover:bg-white transition shadow-neon text-center">
+                        [[ ВЫЗВАТЬ МАСТЕРА ]]
+                    </a>
+                </div>
+            </div>
+            
+            <div class="md:w-1/2" data-aos="zoom-in" data-aos-delay="200">
+                <div class="relative group">
+                    <div class="absolute -inset-1 bg-gradient-to-r from-neon-green to-blue-600 rounded-lg blur opacity-25 group-hover:opacity-75 transition duration-1000 group-hover:duration-200"></div>
+                    <img src="https://images.unsplash.com/photo-1597872250969-9669539b1835?q=80&w=800&auto=format&fit=crop" 
+                         alt="PC Repair" 
+                         class="relative w-full rounded-lg shadow-2xl border border-gray-800 grayscale group-hover:grayscale-0 transition duration-500">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-20 bg-dark-bg border-t border-gray-900">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-tech text-center mb-16 text-white uppercase tracking-widest">
+                <span class="text-neon-green">///</span> Системные услуги
+            </h2>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-card-bg p-8 border border-gray-800 hover:border-neon-green transition group" data-aos="fade-up">
+                    <div class="text-4xl text-gray-600 group-hover:text-neon-green mb-4 transition">💽</div>
+                    <h3 class="text-xl font-bold text-white mb-2 font-tech">Установка Windows</h3>
+                    <p class="text-gray-500 text-sm">Чистая установка, драйверы, сохранение данных. Настройка под игры или работу.</p>
+                </div>
+
+                <div class="bg-card-bg p-8 border border-gray-800 hover:border-neon-green transition group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-4xl text-gray-600 group-hover:text-neon-green mb-4 transition">🧹</div>
+                    <h3 class="text-xl font-bold text-white mb-2 font-tech">Чистка и Термопаста</h3>
+                    <p class="text-gray-500 text-sm">Греется ноутбук? Шумит кулер? Полная разборка и профилактика системы охлаждения.</p>
+                </div>
+
+                <div class="bg-card-bg p-8 border border-gray-800 hover:border-neon-green transition group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-4xl text-gray-600 group-hover:text-neon-green mb-4 transition">🔌</div>
+                    <h3 class="text-xl font-bold text-white mb-2 font-tech">Ремонт Железа</h3>
+                    <p class="text-gray-500 text-sm">Замена экрана, клавиатуры, жесткого диска. Пайка чипов, ремонт блока питания.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-black relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full overflow-hidden opacity-10 pointer-events-none">
+            <div class="whitespace-nowrap animate-marquee text-6xl font-tech text-white font-black">
+                REPAIR FIX INSTALL OPTIMIZE UPDATE UPGRADE REPAIR FIX INSTALL
+            </div>
+        </div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <h2 class="text-3xl font-tech text-white mb-6 uppercase">Не доверяй дилетантам</h2>
+                    <ul class="space-y-4 text-gray-300">
+                        <li class="flex items-center gap-4">
+                            <span class="text-neon-green">>></span>
+                            <span>Оплата только за <strong class="text-white">результат</strong>. Не починил — не платишь.</span>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <span class="text-neon-green">>></span>
+                            <span>Фиксированные цены. Никаких "ну тут еще за болтики доплатить".</span>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <span class="text-neon-green">>></span>
+                            <span>Гарантия на работы <strong class="text-white">6 месяцев</strong>.</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-card-bg p-6 border border-gray-800 rounded-xl" data-aos="fade-left">
+                    <div class="flex justify-between items-end border-b border-gray-800 pb-4 mb-4">
+                        <span class="text-gray-500">Диагностика</span>
+                        <span class="text-neon-green font-mono">0 ₴</span>
+                    </div>
+                    <div class="flex justify-between items-end border-b border-gray-800 pb-4 mb-4">
+                        <span class="text-gray-500">Установка Windows</span>
+                        <span class="text-white font-mono">от 400 ₴</span>
+                    </div>
+                    <div class="flex justify-between items-end border-b border-gray-800 pb-4 mb-4">
+                        <span class="text-gray-500">Чистка от пыли</span>
+                        <span class="text-white font-mono">от 350 ₴</span>
+                    </div>
+                    <div class="flex justify-between items-end">
+                        <span class="text-gray-500">Сборка ПК</span>
+                        <span class="text-white font-mono">от 800 ₴</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 bg-dark-bg">
+        <div class="container mx-auto px-6 max-w-2xl text-center">
+            <h2 class="text-3xl font-tech text-white mb-2">Сломался ПК?</h2>
+            <p class="text-gray-400 mb-10">Оставь заявку, перезвоню через 5 минут и скажу цену ремонта.</p>
+            
+            <form action="https://formsubmit.co/zerosub253@gmail.com" method="POST" class="space-y-4 text-left">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_subject" value="Заявка на ремонт ПК!">
+                <input type="hidden" name="_next" value="https://t.me/WMiracleMan">
+
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div>
+                        <label class="text-xs text-neon-green font-bold uppercase ml-1">Имя</label>
+                        <input type="text" name="name" required class="w-full bg-black border border-gray-700 text-white p-4 rounded focus:outline-none focus:border-neon-green transition" placeholder="Алексей">
+                    </div>
+                    <div>
+                        <label class="text-xs text-neon-green font-bold uppercase ml-1">Телефон</label>
+                        <input type="text" name="phone" required class="w-full bg-black border border-gray-700 text-white p-4 rounded focus:outline-none focus:border-neon-green transition" placeholder="+380...">
+                    </div>
+                </div>
+                
+                <div>
+                    <label class="text-xs text-neon-green font-bold uppercase ml-1">Проблема</label>
+                    <textarea name="problem" class="w-full bg-black border border-gray-700 text-white p-4 rounded focus:outline-none focus:border-neon-green transition h-32" placeholder="Синий экран, не включается..."></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-neon-green text-black font-black font-tech text-xl py-5 hover:bg-white transition uppercase tracking-widest shadow-neon">
+                    ВЫЗВАТЬ МАСТЕРА
+                </button>
+            </form>
+            
+            <p class="mt-8 text-gray-500 text-sm">Или звони напрямую: <a href="tel:+380990000000" class="text-white hover:text-neon-green transition font-bold">+38 (099) 000-00-00</a></p>
+        </div>
+    </section>
+
+    <footer class="bg-black py-8 border-t border-gray-900 text-center text-gray-600 text-xs font-mono">
+        SYSTEM STATUS: ONLINE <span class="text-neon-green">●</span><br>
+        © 2026 PC FIX ODESA.
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init();</script>
+</body>
+</html>
